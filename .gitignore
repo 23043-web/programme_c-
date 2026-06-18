@@ -1,0 +1,25 @@
+# Compiled binaries
+*.exe
+*.obj
+*.o
+*.out
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.ncb
+*.sdf
+*.opensdf
+ipch/
+*.VC.db
+*.VC.opendb
+
+# Windows shortcuts
+*.lnk
+
+# Build output
+Debug/
+Release/
+x64/
+x86/
